@@ -1,5 +1,5 @@
 ---
-pagetitle: "Map Gallery | Christopher B. Goodman"
+pagetitle: "Map Gallery"
 title: "Map Gallery"
 sidebar: true
 toc: false

@@ -1,5 +1,5 @@
 ---
-pagetitle: "Research | Christopher B. Goodman"
+pagetitle: "Research"
 sidebar: false
 toc: true
 toc-location: right

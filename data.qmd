@@ -1,5 +1,5 @@
 ---
-pagetitle: "Data | Christopher B. Goodman"
+pagetitle: "Data"
 sidebar: false
 toc: false
 page-layout: full

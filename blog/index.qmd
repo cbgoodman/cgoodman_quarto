@@ -1,5 +1,5 @@
 ---
-pagetitle: "Blog | Christopher B. Goodman"
+pagetitle: "Blog"
 author: ""
 sidebar: false
 page-layout: full
