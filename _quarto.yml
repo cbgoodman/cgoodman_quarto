@@ -35,8 +35,8 @@ website:
 
   announcement:
     icon: envelope-open
-    dismissable: true
-    content: "Click [here](subscribe.html) to subscribe to these posts via email."
+    dismissable: false
+    content: "[Subscribe to these posts via email →](subscribe.html)."
     type: light
     position: below-navbar
 
