@@ -1,0 +1,11 @@
+---
+title: "All Series"
+description: "Browse all series"
+listing:
+  contents:
+      - future-lgm.qmd
+  type: grid
+  fields: [title, description, date]
+  sort: "date asc"
+  grid-columns: 2
+---

@@ -7,11 +7,23 @@ listing:
   - id: posts
     contents: "*/*.qmd"
     sort: "date desc"
-    template: ../html/blog/listing-test.ejs 
+    type: table
+    fields: [date, title]
+    sort-ui: false
+    filter-ui: false
+    #template: ../html/blog/listing-test.ejs 
     categories: true
-    page-size: 5 
-toc-location: right
-date-format: "MMMM D, YYYY"
+    page-size: 7
+  - id: series
+    contents:
+      - future-lgm.qmd
+    type: grid
+    fields: [title, description]
+    categories: false
+    grid-columns: 2
+    max-items: 2
+toc: false
+date-format: medium
 code-tools: false
 comments: false
 format: 
@@ -24,6 +36,14 @@ format:
           }
           </style>
 ---
+### Featured Series
+
+::: {#series .small}
+:::
+
+[All Series →](series.qmd)
+
+### Posts
 
 :::{#posts}
 :::

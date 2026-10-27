@@ -1,0 +1,27 @@
+---
+title: "The Future of Local Government Education"
+description: "A series of thoughts about where I see the future of local government management going, why that's important, and what we can do about it."
+date: 2026-09-08
+listing:
+  contents:
+    - "2026-08-27-thinking-lgm/*.qmd"
+    - "2026-10-27-various-audiences-mpa/*.qmd"
+  type: grid
+  fields: [title, description, date]
+  sort: "date asc"
+  grid-columns: 2
+---
+
+```{=html}
+<style>
+
+div.quarto-title-meta-heading {
+  visibility: hidden;
+}
+
+p.date {
+  visibility: hidden;
+}
+
+</style>
+```

@@ -44,8 +44,7 @@ website:
     creator: "@cbgoodman"
     site: "@cbgoodman"
   
-  open-graph:
-    locale: en_US
+  open-graph: true
   
   google-analytics: "G-X6T9KJM7FQ"
 

@@ -1,0 +1,12 @@
+{
+  "hash": "9a7888635be5e819c3a2ed75c6a3071d",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"The Future of Local Government Education\"\ndescription: \"A series of thoughts about where I see the future of local government management going, why that's important, and what we can do about it.\"\ndate: 2026-09-08\nlisting:\n  contents:\n    - \"2026-08-27-thinking-lgm-pt-1/*.qmd\"\n    - \"2026-09-08-thinking-lgm-pt-2/*.qmd\"\n  type: grid\n  fields: [title, description, date]\n  sort: \"date asc\"\n  grid-columns: 2\n---\n\n```{html}\n<style>\ndiv.quarto-title-meta-heading {\n  visibility: hidden;\n}\n\n</style>\n```\n\n",
+    "supporting": [
+      "future-lgm_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

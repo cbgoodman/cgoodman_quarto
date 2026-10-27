@@ -7,7 +7,7 @@ page-layout: full
 
 This page has links to datasets, replication data, and other research resources.
 
-::: {.grid}::: 
+::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
 
