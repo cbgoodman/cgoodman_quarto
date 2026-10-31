@@ -1,5 +1,5 @@
 # Date format
-date-format: "MMMM D, YYYY"
+date-format: "iso"
 
 # Enable banner style title blocks
 title-block-banner: true

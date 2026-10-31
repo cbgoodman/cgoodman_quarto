@@ -9,6 +9,7 @@ listing:
     sort: "date desc"
     type: table
     fields: [date, title]
+    date-format: "iso"
     sort-ui: false
     filter-ui: false
     #template: ../html/blog/listing-test.ejs 
