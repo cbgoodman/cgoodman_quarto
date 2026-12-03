@@ -1,0 +1,25 @@
+---
+title: "Uses (December 2026)"
+date: "2026-12-03"
+description: "Some things are too heavy."
+categories:
+  - technology
+format:
+  html: 
+    fig-cap-location: margin
+    code-copy: true
+---
+
+
+A couple of updates to my [Uses](../../uses.html) page.
+
+**Hardware**:
+
+- New iPhone 18 Pro.
+- New Apple Watch Ultra 4. The better HR sensor got me, and my 3's trade-in value was much higher than I though it would be.
+
+**Software**:
+
+- I swapped out [Raycast](https://www.raycast.com) for [TinyCast](https://tinycast.dev). Raycast 2.0 went too far down the AI rabbit hole for me. Mostly in that it bogged down the whole app, so it ended up much slower than I prefer. TinyCast is quick and lightweight plus it is settings and feature compatible with Raycast. 
+- [Ben McCarty](https://benricemccarthy.ghost.io/) released [Tripod](https://benricemccarthy.ghost.io/tripod/), a phenomenal podcast app, in the middle of November, and it completely displaced [Overcast](https://www.overcast.fm) for me. The [Castro](https://castro.fm)-like inbox model completely works for my sporadic listening of some podcasts. I can triage the podcasts I only occasionally listen to in the inbox and send the regulars straight to the queue.
+- Unfortunately, work has more or less forced me into using Outlook again. It's a bad macOS app, so I use it exclusively on the web. The iOS app is better but still not as good as Spark.
